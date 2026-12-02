@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/us-history/)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
 [![Claude Skills](https://img.shields.io/badge/Uses-Claude%20Skills-DA7857?logo=anthropic)](https://github.com/dmccreary/ibook-skills)
@@ -13,7 +14,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/us-history/](htt
 
 ## Overview
 
-This is an interactive, AI-assisted intelligent textbook on United States History designed for high school students — from colonial origins through the modern era, aligned to state standards and College Board frameworks. Built using MkDocs with the Material theme, it incorporates a 450-concept learning graph, 21 fully-developed chapters with quizzes, an AI mascot (Liberty the Bald Eagle), and rich interactive elements.
+This is an interactive, AI-assisted intelligent textbook on United States History designed for high school students — from colonial origins through the modern era, aligned to state standards and College Board frameworks. Built using MkDocs with the Material theme (it also builds with Zensical, the Rust-based successor to MkDocs from the same team), it incorporates a 450-concept learning graph, 21 fully-developed chapters with quizzes, an AI mascot (Liberty the Bald Eagle), and rich interactive elements.
 
 What sets this textbook apart is its emphasis on four transferable analytical skills woven throughout every chapter: **critical thinking**, **systems thinking**, **recognizing cognitive bias**, and **detecting misinformation**. Rather than simply presenting historical facts, each chapter asks students to examine evidence, trace feedback loops, and evaluate the reliability of sources — skills that apply far beyond U.S. History.
 
@@ -51,6 +52,7 @@ This project uses MkDocs with the Material theme and several plugins:
 
 ```bash
 pip install mkdocs mkdocs-material mkdocs-glightbox
+pip install zensical  # the Rust-based successor to MkDocs; also supported
 ```
 
 ### Build and Serve Locally
@@ -59,6 +61,7 @@ Serve locally with live reload:
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://localhost:8000`
@@ -67,6 +70,7 @@ Build the static site:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 ### Deploy to GitHub Pages
@@ -157,6 +161,7 @@ This project is built on excellent open source tools:
 
 - **[MkDocs](https://www.mkdocs.org/)** — Static site generator for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** — Responsive, feature-rich theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[mkdocs-glightbox](https://github.com/blueswen/mkdocs-glightbox)** — Image lightbox plugin
 - **[vis-network](https://visjs.org/)** — Network visualization for the learning graph viewer
 - **[Claude AI](https://claude.ai)** by Anthropic — AI-assisted content and skill generation
