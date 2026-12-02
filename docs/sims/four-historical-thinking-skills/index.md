@@ -1,8 +1,10 @@
 ---
 title: Four Historical Thinking Skills Explorer
 description: Interactive four-quadrant diagram exploring Causation, Continuity and Change, Comparison, and Contextualization — with definitions and U.S. history examples for each skill.
-image: /sims/four-historical-thinking-skills/four-historical-thinking-skills.png
-og:image: /sims/four-historical-thinking-skills/four-historical-thinking-skills.png
+image: sims/four-historical-thinking-skills/four-historical-thinking-skills.png
+og:image: sims/four-historical-thinking-skills/four-historical-thinking-skills.png
+social:
+  cards: false
 status: built
 library: p5.js
 bloom_level: Understand (L2)

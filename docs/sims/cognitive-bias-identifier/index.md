@@ -1,8 +1,10 @@
 ---
 title: Cognitive Bias Identifier
 description: Quiz-based sim presenting historical scenarios where students identify which cognitive bias is at work — confirmation bias, hindsight bias, availability heuristic, in-group favoritism, or presentism.
-image: /sims/cognitive-bias-identifier/cognitive-bias-identifier.png
-og:image: /sims/cognitive-bias-identifier/cognitive-bias-identifier.png
+image: sims/cognitive-bias-identifier/cognitive-bias-identifier.png
+og:image: sims/cognitive-bias-identifier/cognitive-bias-identifier.png
+social:
+  cards: false
 status: built
 library: p5.js
 bloom_level: Apply (L3) — Identify

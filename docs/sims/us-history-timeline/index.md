@@ -1,8 +1,10 @@
 ---
 title: U.S. History Course Timeline (1450–Present)
 description: Interactive course-spanning timeline of twenty U.S. history eras — one per chapter (2–21) — with clickable date-range bars that reveal detailed era summaries and critical-thinking prompts.
-image: /sims/us-history-timeline/us-history-timeline.png
-og:image: /sims/us-history-timeline/us-history-timeline.png
+image: sims/us-history-timeline/us-history-timeline.png
+og:image: sims/us-history-timeline/us-history-timeline.png
+social:
+  cards: false
 status: built
 library: vis-timeline
 bloom_level: Understand (L2)

@@ -1,8 +1,10 @@
 ---
 title: The Columbian Exchange Interactive Web
 description: Interactive diagram of the bidirectional Columbian Exchange showing plants, animals, and diseases moving between the Americas and the Old World, with historical impact ratings and significance notes for each transfer.
-image: /sims/columbian-exchange-web/columbian-exchange-web.png
-og:image: /sims/columbian-exchange-web/columbian-exchange-web.png
+image: sims/columbian-exchange-web/columbian-exchange-web.png
+og:image: sims/columbian-exchange-web/columbian-exchange-web.png
+social:
+  cards: false
 status: built
 library: p5.js
 bloom_level: Understand (L2) — Explain

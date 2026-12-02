@@ -1,5 +1,5 @@
 ---
-title: The Gilded Age: Industrialization and Labor (1865–1890)
+title: "The Gilded Age: Industrialization and Labor (1865–1890)"
 description: The transcontinental railroad, industrial monopolies, Robber Baron capitalism, organized labor's first battles, new immigration, and the transformation of American cities.
 generated_by: claude skill chapter-content-generator
 date: 2026-05-09 14:58:00

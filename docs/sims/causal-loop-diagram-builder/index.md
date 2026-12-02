@@ -1,8 +1,10 @@
 ---
 title: Causal Loop Diagram — Gilded Age Industrial Economy
 description: Interactive causal loop diagram of the late 19th-century U.S. industrial economy with three feedback loops — two reinforcing (growth and investment engines) and one balancing (regulatory brake). Click nodes and edges for historical context; use Find Loops and Trace mode.
-image: /sims/causal-loop-diagram-builder/causal-loop-diagram-builder.png
-og:image: /sims/causal-loop-diagram-builder/causal-loop-diagram-builder.png
+image: sims/causal-loop-diagram-builder/causal-loop-diagram-builder.png
+og:image: sims/causal-loop-diagram-builder/causal-loop-diagram-builder.png
+social:
+  cards: false
 status: built
 library: p5.js
 bloom_level: Analyze (L4) — Examine

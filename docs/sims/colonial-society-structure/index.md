@@ -1,8 +1,10 @@
 ---
 title: Colonial Society Structure
 description: Interactive social pyramid comparing the layered social hierarchies of New England, Middle Colonies, and Southern Colonies — showing legal rights, occupations, and regional differences for each social group.
-image: /sims/colonial-society-structure/colonial-society-structure.png
-og:image: /sims/colonial-society-structure/colonial-society-structure.png
+image: sims/colonial-society-structure/colonial-society-structure.png
+og:image: sims/colonial-society-structure/colonial-society-structure.png
+social:
+  cards: false
 status: built
 library: p5.js
 bloom_level: Understand (L2) — Describe

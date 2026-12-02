@@ -1,8 +1,10 @@
 ---
 title: European Exploration Timeline (1450–1620)
 description: Clickable timeline of 13 major European exploration events from 1450 to 1620, color-coded by nation (Portugal, Spain, England, France, Netherlands). Filter by nation and click events for 2-sentence significance notes.
-image: /sims/european-exploration-timeline/european-exploration-timeline.png
-og:image: /sims/european-exploration-timeline/european-exploration-timeline.png
+image: sims/european-exploration-timeline/european-exploration-timeline.png
+og:image: sims/european-exploration-timeline/european-exploration-timeline.png
+social:
+  cards: false
 status: built
 library: vis-timeline
 bloom_level: Remember (L1) — Recall

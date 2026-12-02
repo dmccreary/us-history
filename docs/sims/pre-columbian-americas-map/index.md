@@ -1,8 +1,10 @@
 ---
 title: Pre-Columbian Americas Interactive Map
-description: Clickable stylized map showing the geographic locations and key characteristics of six pre-Columbian civilizations: Iroquois Confederacy, Mississippian Culture, Aztec Empire, Inca Empire, Pueblo cultures, and Pacific Northwest peoples.
-image: /sims/pre-columbian-americas-map/pre-columbian-americas-map.png
-og:image: /sims/pre-columbian-americas-map/pre-columbian-americas-map.png
+description: "Clickable stylized map showing the geographic locations and key characteristics of six pre-Columbian civilizations: Iroquois Confederacy, Mississippian Culture, Aztec Empire, Inca Empire, Pueblo cultures, and Pacific Northwest peoples."
+image: sims/pre-columbian-americas-map/pre-columbian-americas-map.png
+og:image: sims/pre-columbian-americas-map/pre-columbian-americas-map.png
+social:
+  cards: false
 status: built
 library: p5.js
 bloom_level: Remember (L1) — Identify

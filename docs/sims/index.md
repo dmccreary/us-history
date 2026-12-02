@@ -1,8 +1,10 @@
 ---
 title: List of MicroSims for U.S. History
 description: A list of all the interactive MicroSims used in the U.S. History intelligent textbook
-image: /sims/index-screen-image.png
-og:image: /sims/index-screen-image.png
+image: sims/index-screen-image.png
+og:image: sims/index-screen-image.png
+social:
+  cards: false
 hide:
     - toc
 ---

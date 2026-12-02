@@ -1,8 +1,10 @@
 ---
 title: Primary Source Analysis — HAPP Framework
-description: Step-through scaffold for analyzing primary sources using the HAPP framework: Historical Situation, Audience, Purpose, and Point of View, culminating in a sourcing claim.
-image: /sims/primary-source-analyzer/primary-source-analyzer.png
-og:image: /sims/primary-source-analyzer/primary-source-analyzer.png
+description: "Step-through scaffold for analyzing primary sources using the HAPP framework: Historical Situation, Audience, Purpose, and Point of View, culminating in a sourcing claim."
+image: sims/primary-source-analyzer/primary-source-analyzer.png
+og:image: sims/primary-source-analyzer/primary-source-analyzer.png
+social:
+  cards: false
 status: built
 library: p5.js
 bloom_level: Apply (L3) — Use

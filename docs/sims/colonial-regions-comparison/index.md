@@ -1,8 +1,10 @@
 ---
 title: Three Colonial Regions Comparison
 description: Side-by-side comparison of New England, Middle Colonies, and Southern Colonies across five dimensions — economy, religion, labor system, governance, and tensions with Britain. Select two regions to activate color-coded Compare mode.
-image: /sims/colonial-regions-comparison/colonial-regions-comparison.png
-og:image: /sims/colonial-regions-comparison/colonial-regions-comparison.png
+image: sims/colonial-regions-comparison/colonial-regions-comparison.png
+og:image: sims/colonial-regions-comparison/colonial-regions-comparison.png
+social:
+  cards: false
 status: built
 library: p5.js
 bloom_level: Analyze (L4) — Compare

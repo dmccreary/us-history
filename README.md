@@ -71,8 +71,15 @@ mkdocs build
 
 ### Deploy to GitHub Pages
 
+This site deploys via GitHub Actions (`.github/workflows/docs.yml`), which
+builds with [Zensical](https://zensical.org/) (`zensical build --clean`) and
+publishes to GitHub Pages automatically on every push to `main`. There is no
+manual `mkdocs gh-deploy` step. To build locally with Zensical instead of
+MkDocs:
+
 ```bash
-mkdocs gh-deploy
+pip install zensical
+zensical build
 ```
 
 ### Using the Textbook

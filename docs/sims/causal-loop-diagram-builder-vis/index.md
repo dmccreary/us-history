@@ -1,8 +1,10 @@
 ---
 title: Causal Loop Diagram — Gilded Age Industrial Economy (vis-network)
 description: Draggable vis-network causal loop diagram of the late 19th-century U.S. industrial economy with three feedback loops — two reinforcing and one balancing. Click nodes and edges for historical context; use Find Loops and Trace mode; drag nodes to rearrange.
-image: /sims/causal-loop-diagram-builder-vis/causal-loop-diagram-builder-vis.png
-og:image: /sims/causal-loop-diagram-builder-vis/causal-loop-diagram-builder-vis.png
+image: sims/causal-loop-diagram-builder-vis/causal-loop-diagram-builder-vis.png
+og:image: sims/causal-loop-diagram-builder-vis/causal-loop-diagram-builder-vis.png
+social:
+  cards: false
 status: built
 library: vis-network
 bloom_level: Analyze (L4) — Examine
